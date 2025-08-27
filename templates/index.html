@@ -1,0 +1,43 @@
+<html>
+    <head>
+        <title>Crop41</title>
+       <link rel="stylesheet" href="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css">
+    </head>
+        <body class="bg-success">
+            <div class="container text-center mt-5">
+                 <h3 class="text-white">Predict Your Crop</h3>
+            </div>
+
+          
+                <h3 class="text-center text-white">{{prediction}}</h3>
+            <h3>Predict Your Crop</h3>
+
+            <div> 
+                <form method="POST">
+             
+                    <div>
+                        <label for="sepal_length" class="form-label text-white">sepal_length</label>
+                        <input type="text" class="form-control" name="sepal_length" id="sepal_length" placeholder="Enter sepal_length">
+                    </div>
+                     <div>
+                        <label for="sepal_width" class="form-label text-white">	sepal_width</label>
+                        <input type="text" class="form-control" name="sepal_width" id="sepal_width" placeholder="Enter sepal_width">
+                    </div>
+                     <div>
+                        <label for="petal_length" class="form-label text-white">petal_length</label>
+                        <input type="text" class="form-control" name="petal_length" id="petal_length"  placeholder="Enter petal_length">
+                    </div>
+                     <div>
+                        <label for="petal_width" class="form-label text-white">	petal_width</label>
+                        <input type="text" class="form-control" name="petal_width" id="petal_width"  placeholder="Enter petal_width">
+                    </div>
+
+                    <div>
+                        <button type="submit">Predict Now</button>
+                    </div>
+                </form>
+            </div>
+
+            <script src="	https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css"></script>
+        </body>
+</html>
